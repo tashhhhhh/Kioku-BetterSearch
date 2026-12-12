@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Governed repository (tashhhhhh/Kioku-BetterSearch) (`tashhhhhh/Kioku-BetterSearch`). Default branch: **`master`**.
+Governed repository initialized by control-center (`tashhhhhh/Kioku-BetterSearch`). Default branch: **`master`**.
 
 ## Commands
 
